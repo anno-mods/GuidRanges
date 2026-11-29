@@ -53,6 +53,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | khayi           | 1.556.001.001 | 1.556.999.999 | 
 | Althandir/Altdolphin    | 1.600.000.000 | 1.600.009.999 |
 | sntchk          | 1.602.000.000 | 1.602.009.999 |
+| Azurespecter    | 1.602.010.000 | 1.602.019.999 |
 | aftervespers    | 1.619.950.000 | 1.619.959.999 |
 | s0soking        | 1.700.000.000 | 1.700.000.999 |
 | Cheap Orange    | 1.700.100.000 | 1.700.109.999 |
