@@ -55,6 +55,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | aftervespers    | 1.619.950.000 | 1.619.959.999 |
 | s0soking        | 1.700.000.000 | 1.700.000.999 |
 | Cheap Orange    | 1.700.100.000 | 1.700.109.999 |
+| DasDarki        | 1.717.000.000 | 1.717.099.999 |
 | sssCouchPotato  | 1.739.000.000 | 1.739.000.999 |
 | Hier0nimus      | 1.742.000.000 | 1.742.099.999 |
 | 0skater0        | 1.742.500.000 | 1.742.599.999 |
