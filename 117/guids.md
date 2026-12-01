@@ -50,7 +50,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Qurila          | 1.500.300.000 | 1.500.303.999 |
 | DukeJeans       | 1.500.500.000 | 1.500.504.999 |
 | Drakkam         | 1.555.000.000 | 1.555.099.999 |
-| khayi           | 1.556.001.001 | 1.556.999.999 | 
+| khayi           | 1.556.001.001 | 1.556.099.999 | 
 | Althandir/Altdolphin    | 1.600.000.000 | 1.600.009.999 |
 | sntchk          | 1.602.000.000 | 1.602.009.999 |
 | Azurespecter    | 1.602.010.000 | 1.602.019.999 |
@@ -63,13 +63,13 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | 0skater0        | 1.742.500.000 | 1.742.599.999 |
 | CaptainPandora  | 1.746.000.000 | 1.746.009.999 |   
 | Jopo-JP         | 1.750.000.000 | 1.750.099.999 |
-| MaggusYT        | 1.800.000.000 | 1.800.999.999 |
+| MaggusYT        | 1.800.000.000 | 1.800.099.999 |
 | Aristarkh       | 1.811.700.000 | 1.811.709.999 |
 | Annonymos       | 1.852.000.000 | 1.852.000.999 |
 | Grusin99        | 1.900.000.000 | 1.900.009.999 |
 | pilotfish3      | 1.900.117.000 | 1.900.126.999 |
 | pilotfish3      | 1.950.000.000 | 1.950.000.999 |
-| Excalibur       | 1.992.000.000 | 1.992.999.999 |
+| Excalibur       | 1.992.000.000 | 1.992.099.999 |
 | Taludas         | 1.999.100.000 | 1.999.199.999 |
 | spaardacus      | 1.999.200.000 | 1.999.299.999 |
 | Vadim           | 2.000.100.000 | 2.000.100.999 |
@@ -77,7 +77,8 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | *personal use*  | 2.001.000.000 | 2.001.009.999 |
 | Caliviper/Ekmek | 2.001.010.000 | 2.001.099.999 |
 | antalj          | 2.003.000.000 | 2.003.099.999 |
-| Yodel Kindergarten | 2.023.000.000 | 2.023.199.999 |
+| Yodel Kindergarten | 2.023.000.000 | 2.023.099.999 |
+| Yodel Kindergarten | 2.023.100.000 | 2.023.199.999 |
 | *reserved*      | 2.023.200.000 | 2.023.999.999 |
 | *reserved*      | 2.024.000.000 | 2.039.999.999 |
 | Runacity        | 2.050.000.000 | 2.050.099.999 |
