@@ -38,8 +38,8 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | MrThanh         | 1.401.000.000 | 1.401.009.999 |
 | BluesOne        | 1.402.000.000 | 1.402.009.999 |
 | lin0287         | 1.403.000.000 | 1.403.000.999 |
-| -A-J-           | 1.450.150.000 | 1.450.170.000 |
-| Serp's Mods     | 1.500.000.000 | 1.500.010.000 |
+| AJChegwidden2020 | 1.450.150.000 | 1.450.170.000 |
+| Serp            | 1.500.000.000 | 1.500.010.000 |
 | MrR0b3rt        | 1.500.030.000 | 1.500.039.999 |
 | Jester          | 1.500.040.000 | 1.500.049.999 |
 | mrfixit         | 1.500.050.000 | 1.500.059.999 |
@@ -63,7 +63,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | 0skater0        | 1.742.500.000 | 1.742.599.999 |
 | CaptainPandora  | 1.746.000.000 | 1.746.009.999 |   
 | Jopo-JP         | 1.750.000.000 | 1.750.099.999 |
-| MaggusYT        | 1.800.000.000 | 1.800.099.999 |
+| Maggus          | 1.800.000.000 | 1.800.099.999 |
 | Aristarkh       | 1.811.700.000 | 1.811.709.999 |
 | Annonymos       | 1.852.000.000 | 1.852.000.999 |
 | Grusin99        | 1.900.000.000 | 1.900.009.999 |
@@ -75,7 +75,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Vadim           | 2.000.100.000 | 2.000.100.999 |
 | ewjax           | 2.000.101.000 | 2.000.109.999 |
 | *personal use*  | 2.001.000.000 | 2.001.009.999 |
-| Caliviper/Ekmek | 2.001.010.000 | 2.001.099.999 |
+| Caliviper aka Ekmek | 2.001.010.000 | 2.001.099.999 |
 | Loïs Postula    | 2.002.000.000 | 2.002.009.999 |
 | antalj          | 2.003.000.000 | 2.003.099.999 |
 | Yodel Kindergarten | 2.023.000.000 | 2.023.099.999 |
@@ -87,7 +87,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | arcalys         | 2.075.000.000 | 2.075.099.999 |
 | JimDiGriz77     | 2.077.000.000 | 2.077.099.999 |
 | Przemek         | 2.080.000.000 | 2.080.099.999 |
-| LQ              | 2.100.000.000 | 2.100.009.999 |
+| LoQu88LQ        | 2.100.000.000 | 2.100.009.999 |
 | gammelflei      | 2.110.000.000 | 2.110.000.999 |
 | Finchen         | 2.130.020.000 | 2.130.020.999 |
 | Aleph           | 2.130.025.000 | 2.130.025.999 |
