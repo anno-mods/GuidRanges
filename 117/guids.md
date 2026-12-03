@@ -76,6 +76,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | ewjax           | 2.000.101.000 | 2.000.109.999 |
 | *personal use*  | 2.001.000.000 | 2.001.009.999 |
 | Caliviper/Ekmek | 2.001.010.000 | 2.001.099.999 |
+| Loïs Postula    | 2.002.000.000 | 2.002.009.999 |
 | antalj          | 2.003.000.000 | 2.003.099.999 |
 | Yodel Kindergarten | 2.023.000.000 | 2.023.099.999 |
 | Yodel Kindergarten | 2.023.100.000 | 2.023.199.999 |
