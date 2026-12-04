@@ -116,6 +116,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Panther         | 2.001.200.000 | 2.001.229.999 |
 | Yunaicy         | 2.002.000.000 | 2.002.009.999 |
 | Yodel Kindergarten          | 2.023.000.000 | 2.025.999.999 |
+| Sgt.Pepper      | 2.026.000.000 | 2.026.000.999 |
 | Criss McCloud   | 2.026.500.000 | 2.026.500.999 |
 | ClaudiaSN       | 2.027.000.000 | 2.027.000.999 |
 | JoaquinhoMB     | 2.030.000.000 | 2.030.000.999 |
