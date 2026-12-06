@@ -51,6 +51,9 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | DukeJeans       | 1.500.500.000 | 1.500.504.999 |
 | Drakkam         | 1.555.000.000 | 1.555.099.999 |
 | khayi           | 1.556.001.001 | 1.556.099.999 | 
+| khayi           | 1.556.100.000 | 1.556.199.999 |
+| khayi           | 1.556.200.000 | 1.556.299.999 |
+| khayi           | 1.556.300.000 | 1.556.309.999 |
 | Althandir/Altdolphin    | 1.600.000.000 | 1.600.009.999 |
 | sntchk          | 1.602.000.000 | 1.602.009.999 |
 | Azurespecter    | 1.602.010.000 | 1.602.019.999 |
