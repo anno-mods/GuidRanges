@@ -13,7 +13,6 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 
 | User            |      Start ID |        End ID |
 | :-------------- | ------------: | ------------: |
-| Skydrone97      | 1.990.190.000 | 1.990.199.999 |
 | *Personal use*  | 2.001.000.000 | 2.001.009.999 |
 
 ## Public GUID Ranges
@@ -73,6 +72,10 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Grusin99        | 1.900.000.000 | 1.900.009.999 |
 | pilotfish3      | 1.900.117.000 | 1.900.126.999 |
 | pilotfish3      | 1.950.000.000 | 1.950.000.999 |
+| Skydrone97      | 1.990.117.000 | 1.990.117.999 |
+| Skydrone97      | 1.990.118.000 | 1.990.118.999 |
+| Skydrone97      | 1.990.150.000 | 1.990.150.999 |
+| Skydrone97      | 1.990.190.000 | 1.990.199.999 |
 | Excalibur       | 1.992.000.000 | 1.992.099.999 |
 | Taludas         | 1.999.100.000 | 1.999.199.999 |
 | spaardacus      | 1.999.200.000 | 1.999.299.999 |
