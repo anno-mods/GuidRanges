@@ -13,6 +13,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 
 | User            |      Start ID |        End ID |
 | :-------------- | ------------: | ------------: |
+| Skydrone97      | 1.990.190.000 | 1.990.199.999 |
 | *Personal use*  | 2.001.000.000 | 2.001.009.999 |
 
 ## Public GUID Ranges
