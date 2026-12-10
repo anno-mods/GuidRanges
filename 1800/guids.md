@@ -91,6 +91,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Lady Meridonia  | 1.777.650.000 | 1.777.659.999 |
 | DonnyBresko     | 1.800.000.100 | 1.800.002.099 |
 | Alex.S.         | 1.800.003.000 | 1.800.004.000 |
+| Deso Dexter     | 1.800.800.000 | 1.800.800.999 |
 | SuppaiOnigiri   | 1.818.000.000 | 1.818.000.999 |
 | Hanthe2th       | 1.821.456.000 | 1.821.457.000 |
 | JohnSpoc        | 1.888.888.000 | 1.888.988.000 |
@@ -103,7 +104,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Incipium        | 1.998.000.000 | 1.998.999.999 |
 | Taludas         | 1.999.000.000 | 1.999.999.999 |
 | Ghostbuster     | 2.000.000.000 | 2.000.099.999 |
-| Vadim     | 2.000.100.000 | 2.000.100.999 |
+| Vadim           | 2.000.100.000 | 2.000.100.999 |
 | XAN             | 2.000.150.000 | 2.000.259.999 |
 | Gilded Wraith   | 2.000.260.000 | 2.000.269.999 |
 | citybuilders    | 2.000.502.000 | 2.000.502.999 |
