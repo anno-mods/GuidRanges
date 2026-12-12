@@ -38,6 +38,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | MrThanh         | 1.401.000.000 | 1.401.009.999 |
 | BluesOne        | 1.402.000.000 | 1.402.009.999 |
 | lin0287         | 1.403.000.000 | 1.403.000.999 |
+| Phantasai       | 1.420.117.000 | 1.420.117.999 |
 | AJChegwidden2020 | 1.450.150.000 | 1.450.170.000 |
 | Serp            | 1.500.000.000 | 1.500.010.000 |
 | MrR0b3rt        | 1.500.030.000 | 1.500.039.999 |
