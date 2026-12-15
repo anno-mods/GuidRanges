@@ -20,8 +20,8 @@ Please always consider alternatives before taking one of the precious enum slots
 
 Enum | Author | Mod
 --- | --- | ---
-Mod1 |
-Mod2 |
+Mod1 | Enbesa | Kurila | Almond Orchard
+Mod2 | Enbesa | Kurila | Ebony Orchard
 Mod3 |
 Mod4 |
 Mod5 |
@@ -60,8 +60,6 @@ Camphor | New World | vanilla | Cinnamon Orchard, Camphor Wax Orchard
 Camphor | Arctic |  |
 Camphor | Enbesa | Kurila | Camphor Wax Orchard
 CypressTrees | Enbesa | Kurila | Palm Oil Orchard
-Mod1 | Enbesa | Kurila | Almond Orchard
-Mod2 | Enbesa | Kurila | Ebony Orchard
 
 
 
