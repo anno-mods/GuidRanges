@@ -107,6 +107,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Vadim           | 2.000.100.000 | 2.000.100.999 |
 | XAN             | 2.000.150.000 | 2.000.259.999 |
 | Gilded Wraith   | 2.000.260.000 | 2.000.269.999 |
+| machax 　　　　　| 2.000.300.000 | 2.000.300.999 |
 | citybuilders    | 2.000.502.000 | 2.000.502.999 |
 | 0skater0        | 2.000.510.000 | 2.000.519.999 |
 | HadleyB         | 2.000.999.000 | 2.000.999.999 |
