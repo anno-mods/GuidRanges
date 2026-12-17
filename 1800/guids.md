@@ -50,7 +50,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | exelsior6957    | 1.400.150.000 | 1.400.150.500 |
 | Xobra           | 1.400.200.000 | 1.400.200.999 |
 | Intetsch        | 1.400.201.000 | 1.400.201.999 |
-| Natoncy         | 1.404.000.000 | 1.404.009.999 |
+| Natoncy         | 1.404.000.000 | 1.404.019.999 |
 | Lordys          | 1.404.410.000 | 1.404.449.999 |
 | Phatchara       | 1.410.000.000 | 1.410.000.999 |
 | New Horizons    | 1.414.000.000 | 1.414.999.999 |
