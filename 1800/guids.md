@@ -116,6 +116,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | zreoecho         | 2.001.050.000 | 2.001.050.999 |
 | realeyeSefia    | 2.001.071.000 | 2.001.071.999 |
 | Panther         | 2.001.200.000 | 2.001.229.999 |
+| leandrodaf      | 2.001.300.000 | 2.001.309.999 |
 | Yunaicy         | 2.002.000.000 | 2.002.009.999 |
 | Yodel Kindergarten          | 2.023.000.000 | 2.025.999.999 |
 | Sgt.Pepper      | 2.026.000.000 | 2.026.000.999 |
