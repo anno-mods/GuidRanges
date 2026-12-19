@@ -65,6 +65,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | sssCouchPotato  | 1.739.000.000 | 1.739.000.999 |
 | Hier0nimus      | 1.742.000.000 | 1.742.099.999 |
 | 0skater0        | 1.742.500.000 | 1.742.599.999 |
+| machax          | 1.743.000.000 | 1.743.000.999 |
 | CaptainPandora  | 1.746.000.000 | 1.746.009.999 |   
 | Jopo-JP         | 1.750.000.000 | 1.750.099.999 |
 | Maggus          | 1.800.000.000 | 1.800.099.999 |
