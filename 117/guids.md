@@ -70,6 +70,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | CaptainPandora  | 1.746.000.000 | 1.746.009.999 |   
 | Jopo-JP         | 1.750.000.000 | 1.750.099.999 |
 | Maggus          | 1.800.000.000 | 1.800.099.999 |
+| Deso Dexter     | 1.800.117.000 | 1.800.117.999 |
 | Aristarkh       | 1.811.700.000 | 1.811.709.999 |
 | Zakathuus       | 1.817.000.000 | 1.817.009.999 |
 | Annonymos       | 1.852.000.000 | 1.852.000.999 |
