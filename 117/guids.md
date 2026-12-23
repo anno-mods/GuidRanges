@@ -102,6 +102,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Przemek         | 2.080.000.000 | 2.080.099.999 |
 | homurassr       | 2.095.000.000 | 2.095.099.999 |
 | LoQu88          | 2.100.000.000 | 2.100.009.999 |
+| LoQu88          | 2.100.080.000 | 2.100.089.999 |
 | gammelflei      | 2.110.000.000 | 2.110.000.999 |
 | Finchen         | 2.130.020.000 | 2.130.020.999 |
 | Aleph           | 2.130.025.000 | 2.130.025.999 |
