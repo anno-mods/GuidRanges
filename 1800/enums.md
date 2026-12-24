@@ -158,7 +158,7 @@ Advisor_01_Hannah_BlackDress | Taubenangriff | New Horizons |
 
 Enum | Author | Mod
 --- | --- | ---
-Mod1 |
+Mod1 | Panther | Session Based Regions |
 Mod2 | Taubenangriff | New Horizons |
 Mod3 | Natoncy | Return to the Orient |
 
