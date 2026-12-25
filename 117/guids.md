@@ -27,6 +27,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Mensmaximus     | 1.337.477.000 | 1.337.478.999 |
 | louisthemad     | 1.337.484.000 | 1.337.493.999 |
 | muggenstuermer  | 1.337.500.000 | 1.337.519.999 |
+| gamefreak        | 1.337.520.000 | 1.337.529.999 |
 | schwubbe        | 1.357.000.000 | 1.357.009.999 |
 | Sabular/Sabunata| 1.360.000.000 | 1.360.099.999 |
 | clivedullek     | 1.361.000.000 | 1.361.009.999 |
