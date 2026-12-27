@@ -251,7 +251,7 @@ Mod13 | Hier0nimus | Forest Centre - White & Cold |
 Mod14 | jje1000 | Edad de Oro |
 Mod15 | Tisogno | Maya Treasure
 Mod16 | Natoncy | Return to the Orient
-Mod17 |
+Mod17 | TillMettler | Church hostility - Sun, Storms, Knowledge |
 Mod18 | Zazuno | Newspaper 
 Mod19 | TillMettler | Church hostility - Evernight, Combat |
 Mod20 | Mensmaximus | Citizens Office
