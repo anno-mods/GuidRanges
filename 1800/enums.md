@@ -194,7 +194,7 @@ Enum | Author | Mod
 Mod1 | Natoncy | Return to the Orient |
 Mod2 | Drakkam | New Population Merchants |
 Mod3 | jje1000 | Edad de Oro |
-Mod4 |
+Mod4 | TillMettler | Church district radii |
 Mod5 |
 Mod6 |
 Mod7 |
@@ -253,7 +253,7 @@ Mod15 | Tisogno | Maya Treasure
 Mod16 | Natoncy | Return to the Orient
 Mod17 |
 Mod18 | Zazuno | Newspaper 
-Mod19 |
+Mod19 | TillMettler | Church hostility - Evernight, Combat |
 Mod20 | Mensmaximus | Citizens Office
 
 There are certain unused vanilla UniqueType enums available in certain sessions.
