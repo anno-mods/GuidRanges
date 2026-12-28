@@ -91,6 +91,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Lady Meridonia  | 1.777.650.000 | 1.777.659.999 |
 | DonnyBresko     | 1.800.000.100 | 1.800.002.099 |
 | Alex.S.         | 1.800.003.000 | 1.800.004.000 |
+| Simon-SAH       | 1.800.180.000 | 1.800.180.999 |
 | Deso Dexter     | 1.800.800.000 | 1.800.800.999 |
 | SuppaiOnigiri   | 1.818.000.000 | 1.818.000.999 |
 | Hanthe2th       | 1.821.456.000 | 1.821.457.000 |
