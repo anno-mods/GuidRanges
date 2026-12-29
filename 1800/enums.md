@@ -4,6 +4,8 @@ Please always consider alternatives before taking one of the precious enum slots
 
 - [Anno 1800 Enums](#anno-1800-enums)
   - [FreeAreaType](#freeareatype)
+  - [QuestCategory](#questcategory)
+  - [QuestTrackerCategory / QuestBookCategory](#questtrackercategory--questbookcategory)
   - [ItemAllocation](#itemallocation)
   - [ParticipantID](#participantid)
   - [Region](#region)
@@ -61,8 +63,47 @@ Camphor | Arctic |  |
 Camphor | Enbesa | Kurila | Camphor Wax Orchard
 CypressTrees | Enbesa | Kurila | Palm Oil Orchard
 
+## QuestCategory
 
+Does not have any Mod Enums, so only overwriting (unused or only in scenario used) vanilla enums is possible.
+The QuestCategory decides which **background image** a quest gets in the quest tracker and quest book. The headline is set by the [QuestTrackerCategory](#questtrackercategory--questbookcategory).  
+You only need your own enum if you want your own headline or background image.
 
+If you need a background, you thus have to sacrifice a background image from a vanilla questline, the scenarios are of course best. Then use the Scenario Category for your questline so you have a background image, replace it, and move the scenario quest to a different Category that has no background image. The scenario questlines then has **no** background. Otherwise, they work the same.
+
+Enum | Vanilla usage | Visible in tracker | Own background image | Author | Mod
+--- | --- | --- | --- | --- | ---
+ExplorationQuest | unused | / | no | |
+HappyEventQuest | unused | / | no | Natoncy | Return to the Orient (the 3 visible Eden Burning quests are moved here)
+DLC12Quest | Secret manola quest | 0/37 | no | |
+GGJQuest | Scenario 1: Eden Burning | 3/94 | yes | Natoncy | Return to the Orient (own storyline)
+Scenario2Quest | Scenario 2: Seasons of Silver | 49/73 | yes | |
+Scenario3Quest | Scenario 3: A Clash of Couriers | 28/245 | yes | |
+Scenario4Quest | Scenario 4: Pride & Peddlers | 27/65 | yes | |
+
+## QuestTrackerCategory / QuestBookCategory
+
+Does not have any Mod Enums, so only overwriting (unused or only in scenario used) vanilla enums is possible.  
+Decides the **headline** above the quests. Each QuestCategory is assigned to one of these in `500060`. The quest book uses the separate enum QuestBookCategory in `500919`, so change both.
+
+You have two options here:
+
+- Claim a Tracker-/BookCategory and move its vanilla quests (best would be scenarios) to the category "The World". The scenario still works, but the quests lose their headline.
+- Move the vanilla headline to a category that is not used at all. This was only possible with `DLC12Quest`, which has no headline in vanilla.
+
+Enum | Vanilla headline | Vanilla usage | Author | Mod
+--- | --- | --- | --- | ---
+Main | Your Journey | Campaign | |
+Optional | The World | Optional quests, default | |
+SunkenTreasures (QuestBookCategory: SunkenTreasure) | Sunken Treasures | DLC story | |
+ThePassage | The Passage | DLC story | |
+LandOfLions | The Rise of Emperor Ketema | DLC story | |
+DLC11Quest | Paloma's Story | DLC story | |
+GGJ | The Dam | Scenario only | Natoncy | Return to the Orient (headline "Wadi Al Zahir")
+Scenario2 | The Mine | Scenario only | |
+Scenario3 | The Grand Postal Derby | Scenario only | |
+Scenario4 | Return of the Relics | Scenario only | |
+DLC12Quest | **none** | unused | Natoncy | Return to the Orient (headline "The Dam" for the moved Eden Burning quests)
 
 ## ItemAllocation
 
