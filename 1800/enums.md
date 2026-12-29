@@ -194,6 +194,7 @@ Workforce_Commuter_Captain | Taubenangriff | New Horizons |
 Campaign_character_10_SA_ticketseller | Taubenangriff | New Horizons |
 Resident_tier05_atWork | Taubenangriff | New Horizons |
 Advisor_01_Hannah_BlackDress | Taubenangriff | New Horizons |
+Event_character_01_Arctic |
 
 ## Region
 
