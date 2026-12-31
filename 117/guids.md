@@ -98,7 +98,8 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | Yodel Kindergarten | 2.023.100.000 | 2.023.199.999 |
 | *reserved*      | 2.023.200.000 | 2.023.999.999 |
 | *reserved*      | 2.024.000.000 | 2.039.999.999 |
-| Runacity        | 2.050.000.000 | 2.050.099.999 |
+| Runacity        | 2.050.000.000 | 2.050.099.999 | 
+| Redovas        | 2.062.000.000 | 2.062.009.999 |
 | Judekw2070      | 2.070.000.000 | 2.070.099.999 |
 | arcalys         | 2.075.000.000 | 2.075.099.999 |
 | JimDiGriz77     | 2.077.000.000 | 2.077.099.999 |
