@@ -51,7 +51,7 @@ Before reserving one of the 256 limited InternalIDs, you may try different code,
 | 45 | Vanilla | AF - Crossing Rails-Street |
 | 46 | Vanilla | AF - Crossing Rails-FastStreet |
 | 47 | Vanilla | AF - Crossing Rails-Pipe |
-| 48 .. 49 | | |
+| 48 .. 49 | Jakob | Railway |
 | 50 | Kurila  | Fake Canal |
 | 51 | Vanilla | Canal |
 | 52 | Vanilla | AF - Dirt Street |
@@ -81,11 +81,13 @@ Before reserving one of the 256 limited InternalIDs, you may try different code,
 | 76 | Vanilla | Courtyard Groundplate |
 | 77 | Vanilla | Quay System Base full corners Africa |
 | 78 | Vanilla | Quay System Base Invisible full corners Africa |
+| 79 | Jakob | Elevated Railway |
 | 80 | Lion053 | Enbesa Stone Street OW / NW |
 | 80 ⚠️ | SDesign | SDesign |
 | 81 | Lion053 | Enbesa Desert Street OW / NW |
 | 82 | Vanilla | Nationalpark See 1 OW / NW |
 | 83 | Vanilla | Nationalpark See 2 OW / NW |
+| 84 | Jakob | Elevated Railway |
 | 85 | Kurila | Land Quay Street Asia |
 | 86 | Kurila | Quay Street Africa |
 | 87 | Kurila | Quay Street Arctic |
@@ -98,6 +100,7 @@ Before reserving one of the 256 limited InternalIDs, you may try different code,
 | 94 | New Horizon | Quay System Asia Base |
 | 95 | New Horizon | Quay System Asia Base Invisible |
 | 96 | New Horizon | Quay System Asia Base Buildable |
+| 97 .. 99 | Jakob | Tramway |
 | 100 | Jakob | NW Stone Pavement NW Greenery |
 | 101 | Jakob | OW Stone Concrete Industry |
 | 102 | Return to the Orient | Fast Street Orient |
