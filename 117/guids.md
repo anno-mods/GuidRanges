@@ -115,6 +115,7 @@ If you do not publish mods, but want to have some safe GUIDs to use for personal
 | atayeb          | 2.142.000.000 | 2.142.099.999 |
 | DrMabuseistda   | 2.143.000.000 | 2.143.009.999 |
 | gz2k2           | 2.144.000.000 | 2.144.009.999 |
+| robalais        | 2.144.020.000 | 2.144.024.999 |
 | Hyperion50      | 2.146.001.000 | 2.146.002.000 |
 | Fist_of_Zen     | 2.146.002.001 | 2.146.004.000 |
 | hannover94      | 2.146.004.001 | 2.146.006.000 |
